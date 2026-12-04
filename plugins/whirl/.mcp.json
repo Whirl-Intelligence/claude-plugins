@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "whirl": {
+      "type": "http",
+      "url": "https://api.whirl.sh/claude/mcp"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "whirl",
+  "version": "1.0.0",
+  "description": "Connect Claude to Whirl, the operations workspace where AI agents work on your tasks. Read and update tasks, hand work to a Whirl agent, review its findings and approve the actions it queues.",
+  "author": {
+    "name": "Whirl",
+    "email": "hello@whirl.sh",
+    "url": "https://whirl.sh"
+  },
+  "homepage": "https://docs.whirl.sh",
+  "repository": "https://github.com/whirl-intelligence/claude-plugins",
+  "license": "MIT",
+  "keywords": ["tasks", "operations", "agents", "approvals", "productivity"],
+  "icon": "./icon.png",
+  "documentationUrl": "https://docs.whirl.sh",
+  "supportUrl": "mailto:hello@whirl.sh",
+  "privacyPolicyUrl": "https://whirl.sh/privacy",
+  "termsOfServiceUrl": "https://whirl.sh/terms"
+}

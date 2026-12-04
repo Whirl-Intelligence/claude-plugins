@@ -1,0 +1,19 @@
+{
+  "name": "whirl",
+  "owner": {
+    "name": "Whirl",
+    "email": "hello@whirl.sh"
+  },
+  "metadata": {
+    "description": "Official Claude plugins from Whirl."
+  },
+  "plugins": [
+    {
+      "name": "whirl",
+      "source": "./plugins/whirl",
+      "description": "Work with Whirl tasks, agents and approvals from Claude.",
+      "category": "productivity",
+      "homepage": "https://docs.whirl.sh"
+    }
+  ]
+}
