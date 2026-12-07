@@ -17,7 +17,7 @@
     "approvals",
     "productivity"
   ],
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://docs.whirl.sh/connect",
   "supportUrl": "mailto:hello@whirl.sh",
   "privacyPolicyUrl": "https://whirl.sh/privacy",
