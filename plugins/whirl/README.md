@@ -1,16 +1,22 @@
 # Whirl for Claude
 
-Connect Claude to [Whirl](https://whirl.sh): read and update tasks, hand work to a Whirl agent, review what it found and approve the actions it queues.
+Connect Claude to [Whirl](https://whirl.sh), the operations workspace where AI agents work on your tasks. With the Whirl plugin, Claude can:
 
-Install it in Claude Code:
+- Find your tasks across workspaces and update them.
+- Hand work to a Whirl agent and follow what it finds.
+- Show you the actions agents have queued, and approve or reject them once you confirm.
 
-```
-/plugin install whirl --marketplace whirl-intelligence/claude-plugins
-```
+## Connect
 
-After installing, run `/mcp` and sign in to Whirl. You choose the organization, workspaces and permissions Claude gets; approving actions is off unless you enable it.
+1. Add Whirl from Claude's plugin directory.
+2. Click **Connect** next to the Whirl connector and sign in to Whirl.
+3. Choose the organization, the workspaces Claude can see and what it can do. Approving actions stays off unless you turn it on.
 
-- Documentation: https://docs.whirl.sh
+To disconnect, go to **Settings → API & MCP** in Whirl.
+
+## Links
+
+- Documentation: https://docs.whirl.sh/connect
 - Privacy policy: https://whirl.sh/privacy
 - Terms: https://whirl.sh/terms
 - Support: hello@whirl.sh
